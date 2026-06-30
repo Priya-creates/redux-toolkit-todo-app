@@ -8,25 +8,23 @@ This project was built primarily to strengthen Redux Toolkit concepts and gain h
 
 ## Features
 
-✅ Add new tasks
-✅ Edit existing tasks
-✅ Delete tasks
-✅ Mark tasks as completed/pending
-✅ Filter tasks by:
+- ✅ Add new tasks
+- ✅ Edit existing tasks
+- ✅ Delete tasks
+- ✅ Mark tasks as completed/pending
 
-* All
-* Pending
-* Completed
+- ✅ Filter tasks by:
+  - All
+  - Pending
+  - Completed
 
-✅ Real-time task statistics:
+- ✅ Real-time task statistics:
+  - Total tasks
+  - Completed tasks
+  - Pending tasks
 
-* Total tasks
-* Completed tasks
-* Pending tasks
-
-✅ Local storage persistence (tasks remain after refresh)
-
-✅ Responsive UI
+- ✅ Local storage persistence
+- ✅ Responsive UI
 
 ---
 
